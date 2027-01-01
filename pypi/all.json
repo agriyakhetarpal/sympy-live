@@ -5,19 +5,19 @@
         {
           "comment_text": "",
           "digests": {
-            "md5": "ba29d6428683133b33193dbd98bd7e9a",
-            "sha256": "86174448a69a5b6b5729ccb22228c77fddd2c777945b9cfb9bc69f2b3d3d1e2a"
+            "md5": "fb81536c6042438286597ef468eaf39b",
+            "sha256": "a68dbdaee82bdd746c16105095aea984c81fd55ec091028b622e8e2cbcde5445"
           },
           "downloads": -1,
           "filename": "sympy-1.14.0-py3-none-any.whl",
           "has_sig": false,
-          "md5_digest": "ba29d6428683133b33193dbd98bd7e9a",
+          "md5_digest": "fb81536c6042438286597ef468eaf39b",
           "packagetype": "bdist_wheel",
           "python_version": "py3",
           "requires_python": ">=3.9",
           "size": 4185567,
-          "upload_time": "2026-12-31T03:11:12.907009Z",
-          "upload_time_iso_8601": "2026-12-31T03:11:12.907009Z",
+          "upload_time": "2027-01-01T03:11:50.479032Z",
+          "upload_time_iso_8601": "2027-01-01T03:11:50.479032Z",
           "url": "./sympy-1.14.0-py3-none-any.whl",
           "yanked": false,
           "yanked_reason": null
